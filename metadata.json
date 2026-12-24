@@ -1,0 +1,6 @@
+{
+  "name": "Divine Destinies India",
+  "description": "Immersive spiritual and heritage India tour membership platform for international travelers featuring interactive 3D sacred temple architecture, a warm cultural map of India, and a multilingual booking system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
