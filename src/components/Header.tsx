@@ -26,17 +26,23 @@ export function Header({ language, onNavigate }: HeaderProps) {
 
   return (
     <header className="sticky top-0 z-40 border-b border-[#F5C75E]/22 bg-[#1A0710]/94">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-8 px-6 py-4">
-        {/* Zone 1: Single-element display wordmark */}
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-2.5 sm:gap-8 sm:px-6">
+        {/* Zone 1: Exact brand logo blended directly onto header background */}
         <a
           href="#top"
           onClick={(e) => {
             e.preventDefault();
             handleLink('top');
           }}
-          className="font-display text-lg font-semibold tracking-[0.06em] text-[#FFD97A] whitespace-nowrap shrink-0 transition-colors hover:text-[#FFF0BD] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFD97A]"
+          aria-label="Divine Destinies India — Home"
+          className="inline-flex shrink-0 items-center bg-transparent py-0.5 transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFD97A]"
         >
-          Divine Destinies India
+          <img
+            src="/assets/aistudio/image_logo_dfa1084a.png"
+            alt="Divine Destinies India — Your Journey Our Priority"
+            className="h-10 w-auto object-contain sm:h-12 [filter:drop-shadow(0_0_0.6px_rgba(255,244,222,0.98))_drop-shadow(0_0_1.3px_rgba(255,232,178,0.9))_drop-shadow(0_0_8px_rgba(245,199,94,0.28))]"
+            decoding="async"
+          />
         </a>
 
         {/* Zone 2: 5 concise single-line text nav links */}

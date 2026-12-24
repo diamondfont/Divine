@@ -16,10 +16,23 @@ export function Footer({ language, onNavigate }: FooterProps) {
     <footer className="border-t border-[#F5C75E]/25 bg-[#16060D]/88 py-16 text-[#F0D6C4]">
       <div className="mx-auto grid max-w-7xl gap-10 px-6 md:grid-cols-12">
         <div className="md:col-span-5">
-          <p className="font-display text-xl font-semibold tracking-[0.06em] text-[#FFD97A]">
-            {OFFICIAL_CONTACT.brandName}
-          </p>
-          <p className="mt-3 max-w-sm text-sm leading-relaxed text-[#D8B9A6]">
+          <a
+            href="#top"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate('top');
+            }}
+            aria-label="Divine Destinies India — Back to top"
+            className="inline-flex items-center bg-transparent transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFD97A]"
+          >
+            <img
+              src="/assets/aistudio/image_logo_dfa1084a.png"
+              alt={`${OFFICIAL_CONTACT.brandName} — Your Journey Our Priority`}
+              className="h-16 w-auto object-contain sm:h-[76px] [filter:drop-shadow(0_0_0.7px_rgba(255,244,222,0.98))_drop-shadow(0_0_1.5px_rgba(255,232,178,0.9))_drop-shadow(0_0_9px_rgba(245,199,94,0.3))]"
+              decoding="async"
+            />
+          </a>
+          <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#D8B9A6]">
             {tf.tagline}
           </p>
           <p className="mt-5 text-xs text-[#B69083]">
